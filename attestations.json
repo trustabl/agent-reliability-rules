@@ -421,9 +421,9 @@
       "attested_commit": "b72f0df9f65c26cd722442a7c9ffcd1439cee04e"
     },
     "claude_skill/skill_quality_text.yaml": {
-      "sha256": "5ad88d6de6ab052525ad956c97449d8d3ff354e92e79910c34e7b1817432c4c0",
-      "attested_at": "2026-09-28",
-      "attested_commit": "dddd0ac551a3536519826276abc622c474debaba"
+      "sha256": "b662f46092559d8eca4dceb4fcea4dfd42951e7a4717b38eb9f8e3f5a5fc1d21",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "autogen/error_handling.yaml": {
       "sha256": "18b7d3a8a678bd7e53d120a99fa5b652f8805ce5bc7c036baaac4f0a18bf929d",
@@ -586,9 +586,9 @@
       "attested_commit": "522f9c28c0d42d0d351d9aa59f40495b3485e93f"
     },
     "langchain/tracing.yaml": {
-      "sha256": "8d4f68b5a8a94b8e269ed35660fab23e32e620e599d2186a902c93f05afbebe9",
-      "attested_at": "2026-10-05",
-      "attested_commit": "522f9c28c0d42d0d351d9aa59f40495b3485e93f"
+      "sha256": "2443216fb7a87af477090711324deadac2f1b522280a945b32463a98f93a7b7f",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "mcp/side_effect_bounds.yaml": {
       "sha256": "3a2ebd5574b342a0b0e69a948358d55f073a0dd1a6ea43715d7e98a9180d64f8",
@@ -636,14 +636,14 @@
       "attested_commit": "522f9c28c0d42d0d351d9aa59f40495b3485e93f"
     },
     "agent_config/mcp_client_config.yaml": {
-      "sha256": "4d1d77275b5836faf6279ee5dc7f83fd2b8d16856f3e62f5d0242cab5fdc783b",
-      "attested_at": "2026-11-02",
-      "attested_commit": "89cb797cb22b02338c59baffc3a76568151541b2"
+      "sha256": "f7f6384e60760f0852498dd91892ded03363430c7d9b3361e9d59cf865dd22c5",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "agent_config/preauth_execution.yaml": {
-      "sha256": "daecfdc33bedd17a3bfc14895e0b1becdb72fcbe18d7b250f540022a4fab116c",
-      "attested_at": "2026-10-19",
-      "attested_commit": "f57df3f914d3a14dbf6a254b68a2292a5804d798"
+      "sha256": "7b7385d17f054d1595ac01e7a2727ba4a8ebc231fe9050da78293e7ceb42e371",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "agent_config/agents_md.yaml": {
       "sha256": "1b08a82744e22eb534bfd29adb2954392f5d307ec164b1a6a22d682d6d46d5a9",
@@ -671,9 +671,9 @@
       "attested_commit": "bc5f0defe20e4598c4e5b677b90a8f8b0c70601e"
     },
     "agent_config/exec_capable_allow.yaml": {
-      "sha256": "84bd576a942aa5188ea12cb7b4b820e1a93ca2efba846f0d05538f086fbd6e27",
-      "attested_at": "2026-11-09",
-      "attested_commit": "87547a4afeef604261305eccbf5e65f8e3fea31d"
+      "sha256": "b4a5202541e8c279836f55ec2ebb8664bc0521e3853df41db6bef603963dce67",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "agent_config/fetch_permissions.yaml": {
       "sha256": "7ea908c34ef0500945903343051251da48192e41d8969613a75320665e748815",
@@ -739,6 +739,226 @@
       "sha256": "3b4b5d333de81c1c824cf0dc1cb4c9720a56bb3e4f7cd7186e3c3264d5bdafa0",
       "attested_at": "2026-11-09",
       "attested_commit": "87547a4afeef604261305eccbf5e65f8e3fea31d"
+    },
+    "agent_config/guard_warn_only.yaml": {
+      "sha256": "876b224acff8408f110156c7a248cfd24532fe1d9f487e8ba2d58e0cae1e1ec6",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/guidance_install.yaml": {
+      "sha256": "da119bcf922d6b38bd4a3bf69158e2f5ea779309d87bdfbe8f6ac511079b8beb",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/guidance_instructions.yaml": {
+      "sha256": "05c21944c117284e75590999ce40db62e21941a14374027166f69d7555cb119f",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/mcp_client_env.yaml": {
+      "sha256": "e35e983b3f27781515a3fc7f4268a4c8b7bff77eac2d30b4139887c165477e3f",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/settings_local_committed.yaml": {
+      "sha256": "38236ec528486939db2ab6b4984ab81d86639e01b5211804681552973b8c789c",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/trust_remote_code.yaml": {
+      "sha256": "496b3e42ce6c0422a136884f1e5a101db5a4e0392a925119573f3f0ac57daa5a",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_config/unscoped_allow.yaml": {
+      "sha256": "e201d496a8d0152766baa91cc6468f25935343c9230fe1f7a06d59c87766f3db",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_server/any_origin.yaml": {
+      "sha256": "942c242f3c32ea66d5962b30f1b3340cacee02f76271dc7b07e9a87c914e62d3",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "agent_server/unauthenticated_publish.yaml": {
+      "sha256": "bcf2c9f8790571288f89afd16c443187ad974690acec466768bd39529f48bb00",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "ci/agent_pr_controls.yaml": {
+      "sha256": "d87126a920482c0bed097e509714be299f78b3ef0b80690a94ad1b7144ae81e0",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_sdk/session_resume.yaml": {
+      "sha256": "770044666e94b88ac68105ecb22eb6be0d7d2a64aeb0cc7995bea621a6752b96",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_skill/skill_bundled_content.yaml": {
+      "sha256": "5f783b256413bc8ba39601f6334799b38dbdf429dec4a1497c62ab3d0a28fe0f",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_skill/skill_script_output.yaml": {
+      "sha256": "fcf7b3d0c7d42f0e7b387885f8da89f2c95bdbf8148e0b11ceb26229994307a7",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_skill/skill_selection_and_decoding.yaml": {
+      "sha256": "6b1c077359bf8450ff0f29fd65f593371382e75d4bf97cec78e979e19e5b68df",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_skill/skill_unpinned_install.yaml": {
+      "sha256": "b0ca35cb168525090871a6bec6daf8a869a73e6643ab56702c1c01bf2a725ebf",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "claude_skill/slash_command_safety.yaml": {
+      "sha256": "7b3ac958152b19e25d1024eaf0a5f7d145556506b753bdd0d6e48175680772b8",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "crewai/approval_token_tools.yaml": {
+      "sha256": "ee99d04a68385ba1a0e3aeabbf7416d5592be0f1b9cff06ec26b01a9894f9858",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "google_adk/approval_token_tools.yaml": {
+      "sha256": "55cc78febda3851ea2f3e3cfaeb117d1d28cf67fd1f0419637723937939b7c74",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "google_adk/consequential_tool_gate.yaml": {
+      "sha256": "c0349d07662857ab12711272afaba06dc50336c9b9163669bf005fad408c8801",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "langchain/approval_token_tools.yaml": {
+      "sha256": "59347c2b6ba4ed70e87ad656fc34fc279dc9ab5b05cc8acb57cfdc906d0539ee",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "langchain/consequential_tool_gate.yaml": {
+      "sha256": "b39f7837a5e6397551a3dab07aff42281664b2bc7c6861e505f9143ef61f8ad0",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "langchain/deep_agent_shell.yaml": {
+      "sha256": "c51ebd0ae643cca071feb322eb4ada45e88b68f8c463dd06320cac07ea9bd06b",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "langchain/param_flow_sinks.yaml": {
+      "sha256": "533d7a9f10c5200eb9c40be4610a322fe5c67a1fa6b4c2d91130e181a6f25dee",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/client_launch.yaml": {
+      "sha256": "cbbba88bb2216664b9b9a875d4a2a52181f547dc318619debbcf73cea0c4561f",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/elicitation.yaml": {
+      "sha256": "bd59faa9a9c600c4356caf999a25ea63f4b0a28af52492e2b5bf2df7938c0476",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/package_install.yaml": {
+      "sha256": "65bc626e3aafc7b0f887677f0022949d5d6c5cf1dfc2e55eed0c66131c694dc8",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/param_flow_sinks.yaml": {
+      "sha256": "8d46501b7da260a66d642ffb5547a26bfaa140931c5cdab73717768a15650e70",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/path_prefix_containment.yaml": {
+      "sha256": "5c62cd4668aa8c4dcac92ca17adf3176ab5faadafa145c5ba88e803caf5b33d5",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/secret_and_memory_flows.yaml": {
+      "sha256": "5f9340855992aeb0f3ae152551da2a5e64a7d272c081a85a62c3ad2d1c488b92",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/server_auth_transport.yaml": {
+      "sha256": "a2a3e45ffc0aed341d69d2074914b66648310f2aa531ba6997e68bf048be9705",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/server_exposure.yaml": {
+      "sha256": "9c472fb0a07cc713382a5592bc9fff60c60e0ed307a96799bf3b9a93d597cc97",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/tool_description_directives.yaml": {
+      "sha256": "543ccb1f01e134165b665c86148092e39ee7a22c0a47a93b93a4a7cca089f81b",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "mcp/tool_description_hidden_text.yaml": {
+      "sha256": "cd9e377d234aa502db60100040f97a9593f722c16c9ff3b37acb480d4369dd00",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "observability/reasoning.yaml": {
+      "sha256": "9bcb70b9220f942bb40f2b0525febb26821bffac34187a8925137c24ce8516f2",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "observability/trace_identity.yaml": {
+      "sha256": "225edce21ba0ba7bd71b3bca80be4b077e7a886b8d997d4911957f6d01f2e482",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/agent_tool_wiring.yaml": {
+      "sha256": "4999618ac167a71da8269b66ecfa714d555fdf6d0ff7919c5d61ac904ac40785",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/approval_token_tools.yaml": {
+      "sha256": "b407f41082b0494c8cac5fe356c1acbbd72095b158352b8abf51ad5bcd7ac46d",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/consequential_tool_gate.yaml": {
+      "sha256": "ac9327a1113cace5506149c9eae775d81cef714601126e42c9754eaef0ebcce3",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/handoff_input_filter.yaml": {
+      "sha256": "9a80ccd36e5296aee4964277a00f6c593809deca2674efa926a81e04dd89801d",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/handoff_shell_chain.yaml": {
+      "sha256": "6c36fa1f465bd2af9d14a3a690d6cd3198783eda118d7a32b5b193e08b2f4c2c",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "openai_sdk/tool_safety_overrides.yaml": {
+      "sha256": "2bb22aaac354c594a83644b30ab7878fd6525194dfd9e00a35d4848728d6e099",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "pydantic_ai/approval_token_tools.yaml": {
+      "sha256": "fb0092ae35a7ef4b3c6a27030109aa9608295f88e3376b7ec6cde1d3b513d50b",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "pydantic_ai/consequential_tool_gate.yaml": {
+      "sha256": "d9e30d39376eba47d57d8b937395efaf01f4b5c1f95d6d5793f5f5e95c7f4a96",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+    },
+    "raw_llm_sdk/model_output_sinks.yaml": {
+      "sha256": "b0eb1c58bb11aaace2a9f5f96ff953cfcd7680d3674c88debc7d2bb5feee6e15",
+      "attested_at": "2026-11-30",
+      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     }
   }
 }
