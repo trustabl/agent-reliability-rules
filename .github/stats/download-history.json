@@ -193,6 +193,18 @@
         "bundles": 6072,
         "total": 10287
       }
+    },
+    {
+      "date": "2026-12-14",
+      "bundles": 7514,
+      "statements": 5194,
+      "statements_replaced": 5013,
+      "other": 0,
+      "total": 12708,
+      "since_baseline": {
+        "bundles": 6973,
+        "total": 12148
+      }
     }
   ],
   "baseline_date": "2026-09-04"
