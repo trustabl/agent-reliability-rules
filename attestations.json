@@ -851,9 +851,9 @@
       "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "langchain/param_flow_sinks.yaml": {
-      "sha256": "533d7a9f10c5200eb9c40be4610a322fe5c67a1fa6b4c2d91130e181a6f25dee",
-      "attested_at": "2026-11-30",
-      "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
+      "sha256": "1520e43a138388ba6abe00349daae1773504eb6a3a3730e230472db7d9d8d6e2",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
     },
     "mcp/client_launch.yaml": {
       "sha256": "cbbba88bb2216664b9b9a875d4a2a52181f547dc318619debbcf73cea0c4561f",
@@ -871,9 +871,9 @@
       "attested_commit": "2ff73c6400535a7eb4758efc8c24a200dd22ea55"
     },
     "mcp/param_flow_sinks.yaml": {
-      "sha256": "87f5659b29a188790b1b46591829bf2669c7ca6790ab3d037920c8bd141b8b8c",
-      "attested_at": "2026-12-07",
-      "attested_commit": "0c2f9610e4519bdea3d538ff27095949835a47f7"
+      "sha256": "1d6fe6d67e35bd153a74771f347e6456d33dfe7f66d53ffc19455b8840de48e9",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
     },
     "mcp/path_prefix_containment.yaml": {
       "sha256": "5c62cd4668aa8c4dcac92ca17adf3176ab5faadafa145c5ba88e803caf5b33d5",
@@ -1044,6 +1044,56 @@
       "sha256": "904331d22994b7eac688cde880e251411ebf27aa15e9f37022fb03822dd448dd",
       "attested_at": "2026-12-14",
       "attested_commit": "6f9e46137bceb4ee68d278d41b831c3e5f44cdd5"
+    },
+    "agent_config/guard_hook_fails_open.yaml": {
+      "sha256": "ae2f7edb112aad36390298d89736339fb80eaaf811c8a48979eba0acb0c1923c",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_config/hook_script_missing.yaml": {
+      "sha256": "3e8da835a7cf040a2971465d32bae17c56336fe039af3b7f05293d4f8ceb8e4d",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_config/managed_mcp_skills.yaml": {
+      "sha256": "0b2a734969930fa42ceef084a6f30652adb3f0612d5af2f9827aeb630e54aa70",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_config/otel_exporter_credential.yaml": {
+      "sha256": "b373bb7072e647f077a03a64c48491d42a09af2408ef0bf5c8427cd1b8cf5ece",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_server/circleci_mcp_no_auth.yaml": {
+      "sha256": "c2f6fe64b25c3b480d24755daba5145949047dc655d2dc77b224ecb9633e35eb",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_server/frontmcp_vercel_build.yaml": {
+      "sha256": "afcf4f10c3c5c28347ad0c62f45bc2d86bc377416681557623f4c094dd14a62b",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "agent_server/vite_dev_server_exposed.yaml": {
+      "sha256": "d2721248edd3da44c0a681fa540552e1537660e083263fabe39695856c5be21e",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "observability/claude_otel_content.yaml": {
+      "sha256": "03b5e6d12f8d7e0c864604bb00d3036748a21854e34e452f9642772b935fa18a",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "raw_llm_sdk/template_eval.yaml": {
+      "sha256": "58f1a7a16828faa6a493fd2d948589293f226760c96c008a94f9d349e33f1a5c",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
+    },
+    "vercel_ai/render.yaml": {
+      "sha256": "de7cd0c571ff3a37adb2eb82fd340dbabcb72ade5bfa9048d866028d89120353",
+      "attested_at": "2026-12-21",
+      "attested_commit": "6fbae99fb0f86d8152d9576fb71b22357670f132"
     }
   }
 }
